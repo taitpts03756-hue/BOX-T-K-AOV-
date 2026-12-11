@@ -1,0 +1,6 @@
+{
+  "name": "Box Tự Kỷ AOV - Hộp Thư Góp Ý Ẩn Danh",
+  "description": "Hộp thư góp ý & tâm sự ẩn danh dành cho các thành viên Box Tự Kỷ AOV. Gửi phản hồi, phàn nàn, đóng góp ý kiến về box và kèo Liên Quân hoàn toàn ẩn danh và bảo mật.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

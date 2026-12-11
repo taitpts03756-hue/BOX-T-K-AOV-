@@ -1,0 +1,125 @@
+[
+  {
+    "id": "fb-seed-1",
+    "title": "Góp ý chia đều trình độ khi đánh Kèo Custom 5v5 tối cuối tuần",
+    "content": "Dạo này custom nội bộ box tối T7 và CN toàn chia 1 bên full Chiến Tướng/Thách Đấu, bên kia toàn Tinh Anh/Kim Cương nên thế trận một chiều quá, đánh 8 phút là nát nhà. Đề xuất Admin/Mod trước khi bắt đầu tạo phòng thì bốc thăm hoặc chia đều các tay to sang 2 phe cho kèo kịch tính hơn ạ!",
+    "author": "Support Bị Bỏ Rơi Ở Hang Rồng",
+    "category": "rank_custom",
+    "priority": "high",
+    "status": "in_progress",
+    "isPrivateToAdmin": false,
+    "isPinned": true,
+    "reactions": {
+      "like": 18,
+      "heart": 9,
+      "clown": 2,
+      "angry": 0,
+      "fire": 14
+    },
+    "comments": [
+      {
+        "id": "c-1",
+        "author": "Valhein Đi Rừng 0/7",
+        "content": "Chuẩn luôn bác ơi, hôm qua em bên team bị giã 20-2 cay cú không ngủ được =))",
+        "createdAt": "2026-10-07T09:47:44.057Z"
+      },
+      {
+        "id": "c-2",
+        "author": "BQT Box Tự Kỷ AOV",
+        "content": "BQT đã ghi nhận nhé! Từ tuần này Admin sẽ đứng ra xếp cặp elo tương đương giữa 2 bên trước khi phát pass phòng.",
+        "isAdmin": true,
+        "createdAt": "2026-10-07T12:47:44.057Z"
+      }
+    ],
+    "adminReply": {
+      "content": "Admin đã tiếp nhận và đang triển khai thể thức chia cặp theo điểm rank kể từ giải custom tuần này!",
+      "repliedAt": "2026-10-07T12:47:44.057Z",
+      "repliedBy": "Admin Box Tự Kỷ"
+    },
+    "createdAt": "2026-10-06T14:47:44.057Z"
+  },
+  {
+    "id": "fb-seed-2",
+    "title": "Cần chấn chỉnh thái độ chửi đổng, mic toxic khi leo rank chung",
+    "content": "Hôm qua em có đi rank 5 cùng mấy bạn trong box. Có một bạn cầm Rừng vừa thọt mạng đầu đã bật mic chửi cả team và spam ping liên tục khiến tinh thần mọi người đi xuống. Box mình lập ra để anh em tự kỷ có chỗ chơi vui vẻ, mong Admin nhắc nhở hoặc có quy định phạt mute đối với thành viên toxic khi voice chat.",
+    "author": "Airi Lướt Vào Lòng Địch",
+    "category": "toxic",
+    "priority": "urgent",
+    "status": "resolved",
+    "isPrivateToAdmin": false,
+    "reactions": {
+      "like": 25,
+      "heart": 12,
+      "clown": 1,
+      "angry": 16,
+      "fire": 8
+    },
+    "comments": [
+      {
+        "id": "c-3",
+        "author": "Elsu Bắn Hụt 10 Bắn",
+        "content": "Vote ban khỏi team leo rank 3 ngày nếu tái phạm, chơi game giải trí chứ có phải đi đánh cược đâu mà chửi ghê thế.",
+        "createdAt": "2026-10-07T06:47:44.057Z"
+      }
+    ],
+    "adminReply": {
+      "content": "Admin đã inbox riêng cảnh cáo thành viên liên quan. Nếu tiếp tục có phản ánh toxic trong voice, BQT sẽ kích khỏi box ngay lập tức.",
+      "repliedAt": "2026-10-07T08:47:44.057Z",
+      "repliedBy": "Trưởng Box Tự Kỷ"
+    },
+    "createdAt": "2026-10-06T20:47:44.057Z"
+  },
+  {
+    "id": "fb-seed-3",
+    "title": "Đề xuất mở giải Solo Florentino / Nakroth mini nhận thẻ Quân Huy",
+    "content": "Chào BQT, em thấy box mình dạo này có nhiều cao thủ múa Florentino với Nakroth khét lẹt. Admin có thể trích quỹ hoặc tổ chức giải Solo kỹ năng 1v1 vào giữa tháng, giải nhất nhì ba tặng thẻ nạp Quân Huy hoặc thẻ đổi tên được không ạ? Em xin tài trợ 100k vào quỹ giải!",
+    "author": "Múa Xịt Hoa Không Nhặt",
+    "category": "event",
+    "priority": "normal",
+    "status": "reviewed",
+    "isPrivateToAdmin": false,
+    "reactions": {
+      "like": 31,
+      "heart": 22,
+      "clown": 4,
+      "angry": 0,
+      "fire": 27
+    },
+    "comments": [
+      {
+        "id": "c-4",
+        "author": "Chiến Thần Tà Thần",
+        "content": "Hóng kèo solo Flo nhé, tay tôi hơi cứng nhưng tự tin đè đường!",
+        "createdAt": "2026-10-07T10:47:44.057Z"
+      }
+    ],
+    "createdAt": "2026-10-07T02:47:44.057Z"
+  },
+  {
+    "id": "fb-seed-4",
+    "title": "Tâm sự: Cảm ơn Box Tự Kỷ đã cho tôi chỗ chơi sau chuỗi ngày cô đơn",
+    "content": "Trước đây chơi Liên Quân 1 mình toàn gặp afk với phá game nản tính bỏ game. Tình cờ được bạn kéo vào Box Tự Kỷ AOV, mọi người rủ đánh đêm tuy cũng có ván feed nhưng cười đau cả bụng. Chúc Box Tự Kỷ ngày càng đông vui và gắn bó nhé anh em mặt cười vàng!",
+    "author": "Cựu Cao Thủ Trầm Lặng",
+    "category": "confession",
+    "priority": "low",
+    "status": "reviewed",
+    "isPrivateToAdmin": false,
+    "reactions": {
+      "like": 42,
+      "heart": 38,
+      "clown": 0,
+      "angry": 0,
+      "fire": 19
+    },
+    "comments": [
+      {
+        "id": "c-5",
+        "author": "Admin Box Tự Kỷ",
+        "content": "Cảm ơn bạn! Tiêu chí của Box Tự Kỷ luôn là: chơi hết mình, thắng vui vẻ thua cùng cười, chào mừng bạn đến với mái nhà vàng!",
+        "isAdmin": true,
+        "createdAt": "2026-10-07T11:47:44.057Z"
+      }
+    ],
+    "createdAt": "2026-10-07T04:47:44.057Z"
+  }
+]
